@@ -1,0 +1,9 @@
+title: Pocket Dev Log
+description: A Japanese student building a tennis game with AI — honest notes, real numbers.
+url: "https://sngame2.github.io"
+theme: minima
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
