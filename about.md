@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-I'm a second-year information engineering student in Japan. I build games with AI writing most of the code, while I make the design decisions, playtest, and run the live game.
+I'm a university student in Japan. I build games with AI writing most of the code, while I make the design decisions, playtest, and run the live game.
 
 Current project: **Pocket Tennis Club**, a tennis raising simulation built in Godot — free to play in your browser on [PLiCy](https://plicy.net/GamePlay/243444) and [itch.io](https://sn-gamess.itch.io/pocket-tennis-club).
 
