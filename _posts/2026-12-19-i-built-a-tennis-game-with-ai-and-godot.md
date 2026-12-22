@@ -7,7 +7,7 @@ categories: [Dev Log]
 
 *Disclosure: this post may contain affiliate links. If you buy something through them, I may earn a small commission at no extra cost to you. I only link to tools I actually use.*
 
-I'm a second-year information engineering student in Japan, and for the past few weeks I've been building a tennis raising simulation called **Pocket Tennis Club** — mostly with AI writing the code, and me making the design decisions, playtesting, and running the live game.
+I'm a university student in Japan, and for the past few weeks I've been building a tennis raising simulation called **Pocket Tennis Club** — mostly with AI writing the code, and me making the design decisions, playtesting, and running the live game.
 
 This post is an honest report: what the game is, what the numbers look like, and what actually worked (and didn't) when building a game this way.
 
